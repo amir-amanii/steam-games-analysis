@@ -1,0 +1,16 @@
+question,finding,evidence
+Q1,14.9% of games are free; prices of paid games are right-skewed,"median=4.61$, mean=6.98$, skew=22.70 -> log1p 0.52"
+Q2,The most games were released in 2026,"34,122 games; 34,122 games in 2026; data collected: 2026-12-20"
+Q3,Most frequent genres: Indie,"105,347 games (71.0%)"
+Q3,Most frequent tags: Singleplayer,"50,761 games (34.2%)"
+Q4,Highest share of 20k+ owners: Massively Multiplayer; best user rating: Casual,38.5% of games have 20k+ owners; median rating 83.6%
+Q5,Price vs rating: weak positive relationship,"Spearman ρ=0.110, p=3.4e-71, n=26,117"
+Q6,Languages vs owners: weak positive relationship (not necessarily causal: big-budget games tend to have both more languages and more owners),"Spearman ρ=0.135, p=0, n=111,549"
+Q7,"windows: 100.0%, mac: 18.0%, linux: 13.8%","n=148,322"
+Q8,publishers: most games = BFG Entertainment; best rated: HIKARI FIELD,554 games
+Q8,developers: most games = EroticGamesClub; best rated: Randumb Studios,243 games
+Q9,Metacritic vs user rating: strong positive relationship,"Spearman ρ=0.581, p=0, n=4,034"
+Q10,achievements vs peak_ccu: weak positive relationship,"Spearman ρ=0.199, p=0, n=148,322"
+Q10,achievements vs owners_mid: weak positive relationship,"Spearman ρ=0.159, p=0, n=112,715"
+Q10,dlc_count vs peak_ccu: weak positive relationship,"Spearman ρ=0.236, p=0, n=148,322"
+Q10,dlc_count vs owners_mid: weak positive relationship,"Spearman ρ=0.224, p=0, n=112,715"

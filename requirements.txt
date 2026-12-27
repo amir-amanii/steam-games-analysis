@@ -1,0 +1,9 @@
+numpy
+pandas>=2.0
+matplotlib
+seaborn
+plotly
+scipy
+scikit-learn
+pyarrow
+jupyter
